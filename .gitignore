@@ -1,0 +1,17 @@
+.env
+.token_cache.json
+state/
+logs/
+data/
+results/
+__pycache__/
+STOP
+
+# 공개 저장소에 올리지 않는 것: 계좌 잔고가 보이는 대시보드, 개인 매매 기록이 든 메모·회의록
+dashboard.html
+reports/
+SUMMARY.md
+*.pdf
+.DS_Store
+.gitignore.bak
+.pytest_cache/
